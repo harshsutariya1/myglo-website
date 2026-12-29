@@ -9,7 +9,6 @@ import BusinessSuite from './components/BusinessSuite';
 import PricingSection from './components/PricingSection';
 import CommunitySpotlight from './components/CommunitySpotlight';
 import TrustSafety from './components/TrustSafety';
-import RoadmapSection from './components/RoadmapSection';
 import WaitlistSection from './components/WaitlistSection';
 import FaqSection from './components/FaqSection';
 import ContactSection from './components/ContactSection';
@@ -37,7 +36,6 @@ const App = () => {
       <PricingSection />
       <CommunitySpotlight />
       <TrustSafety />
-      <RoadmapSection />
       <FaqSection />
       <WaitlistSection />
       <ContactSection />
